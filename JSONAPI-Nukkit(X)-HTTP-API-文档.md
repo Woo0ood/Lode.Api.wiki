@@ -53,7 +53,7 @@ Response 返回的值是 [JsonResult](#JsonResult) 的序列化值。
 
 # API 文档目录
 
-- [Server Action API](../Server-Action-API)
-- [Plugin Action API](../Plugin-Action-API)
-- [User Action API](../User-Action-API)
-- [Item Action API](../Item-Action-API)
+- [Server Action API](./Server-Action-API)
+- [Plugin Action API](./Plugin-Action-API)
+- [User Action API](./User-Action-API)
+- [Item Action API](./Item-Action-API)
