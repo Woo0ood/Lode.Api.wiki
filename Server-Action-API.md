@@ -1,9 +1,8 @@
-# JSONAPI-Nukkit (X) HTTP API 文档
-# **Server Action**
+# API 文档描述
 
-API 文档描述
+### Version 20190823.01
 
-Version 20190823.01
+---
 
 # APIs
 
