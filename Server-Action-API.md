@@ -6,9 +6,9 @@
 
 # APIs
 
-> `POST` /api/Server/GetServerInfo
+> ## `POST` /api/Server/GetServerInfo
 
-## 获取服务器信息
+### 获取服务器信息
 
 - Request
 
@@ -22,9 +22,9 @@
     
 ---
 
-> `POST` /api/Server/ExecuteCommand
+> ## `POST` /api/Server/ExecuteCommand
 
-## 执行 Console Command
+### 执行 Console Command
 
 - Request
 
@@ -40,9 +40,9 @@
 
 ---
 
-> `POST` /api/Server/SetMaxPlayer
+> ## `POST` /api/Server/SetMaxPlayer
 
-## 临时设置允许的最大玩家数量
+### 临时设置允许的最大玩家数量
 
 - Request
 
@@ -58,9 +58,9 @@
 
 ---
 
-> `POST` /api/Server/SetAutoSave
+> ## `POST` /api/Server/SetAutoSave
 
-## 设置服务器是否开启自动保存
+### 设置服务器是否开启自动保存
 
 - Request
 
@@ -76,9 +76,9 @@
 
 ---
 
-> `POST` /api/Server/SendBroadcastMessage
+> ## `POST` /api/Server/SendBroadcastMessage
 
-## 发送 Broadcast Message
+### 发送 Broadcast Message
 
 - Request
 
@@ -94,9 +94,9 @@
 
 ---
 
-> `POST` /api/Server/SetServerProps
+> ## `POST` /api/Server/SetServerProps
 
-## 修改服务器配置文件（server.properties）
+### 修改服务器配置文件（server.properties）
 
 - Request
 
