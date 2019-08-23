@@ -9,4 +9,4 @@ JSONAPI-Nukkit(X) 是一个用于 Nukkit(X) 服务器的插件。提供了访问
 # 指南
 - [如何调用 HTTP API](如何调用-HTTP-API)
 - [如何使用 JSONAPI-Nukkit(X) WebSocket Server](如何使用-JSONAPI-Nukkit(X)-WebSocket-Server)
-- [JSONAPI-Nukkit(X) 事件通知的 WebSocket Server](JSONAPI-Nukkit(X)-事件通知的-WebSocket Server)
+- [JSONAPI-Nukkit(X) 事件通知的 WebSocket Server](JSONAPI-Nukkit(X)-事件通知的-WebSocket-Server)
