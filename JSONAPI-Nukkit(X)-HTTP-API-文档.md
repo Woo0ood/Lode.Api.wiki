@@ -1,14 +1,12 @@
-# JSONAPI-Nukkit(X) HTTP API 文档
+# 说明
 
-## 说明
-
-### Request
+## Request
 
 Resques 所需要的入参均放置于 `query` 的 `Data` 参数下，Data 参数的值是将入参对象按照[入参约定格式](#入参约定格式)序列化为字符串的值。
 
 **在 API 文档中，我们只体现 Data 的定义**
 
-#### 示例
+### 示例
 
 调用 `POST` /api/Server/ExecuteCommand 接口来运行一条命令：
 
@@ -28,7 +26,7 @@ Request 中 ExecuteCommandParam 的定义是：
 
 POST: `example.com/api/Server/ExecuteCommand?Data={"TimeStamp":1565975076000, "Data": {"command": "Hello World!"}}`
 
-### Response
+## Response
 
 Response 返回的值是 [JsonResult](#JsonResult) 的序列化值。
 
@@ -36,7 +34,7 @@ Response 返回的值是 [JsonResult](#JsonResult) 的序列化值。
 
 ---
 
-### 入参约定格式
+## 入参约定格式
 ```javascript
 {
     "TimeStamp": 1565975076000,          // UNIX 时间戳，毫秒
@@ -44,7 +42,7 @@ Response 返回的值是 [JsonResult](#JsonResult) 的序列化值。
 }
 ```
 
-### JsonResult
+## JsonResult
 ```javascript
 {
     "code": 200,                        // 状态码
@@ -53,4 +51,9 @@ Response 返回的值是 [JsonResult](#JsonResult) 的序列化值。
 }
 ```
 
-## API 文档目录
+# API 文档目录
+
+- [Server Action API](../Server-Action-API)
+- [Plugin Action API](../Plugin-Action-API)
+- [User Action API](../User-Action-API)
+- [Item Action API](../Item-Action-API)
