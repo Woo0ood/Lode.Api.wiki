@@ -195,7 +195,7 @@
 | port | int | Nukkit 的游戏端口 | 19132 |
 | version | string | Nukkit 的游戏版本号 | v1.12.0 |
 | onlinePlayerCount | int | 当前在线玩家数量 | 0 |
-| ip | string | int | Nukkit 绑定的 IP 地址 | 0.0.0.0 |
+| ip | string | Nukkit 绑定的 IP 地址 | 0.0.0.0 |
 | maxPlayerCount | int | 当前设定的最大玩家数量 | 20 |
 | motd | string | Nukkit-Server 的 motd | 一个 MCPE 服务器 |
 | subMotd | string | Nukkit-Server 的 sub-motd | 由 Nukkit 强力驱动| 
